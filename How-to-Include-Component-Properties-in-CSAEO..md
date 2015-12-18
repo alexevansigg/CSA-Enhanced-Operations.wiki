@@ -1,8 +1,8 @@
-Although it can't be garenteed that all Subscriptions in CSA will have the same Component Model behind them, this is quite often the case, Many customer begin their cloud Journey with a simple "Server-As-A-Service" what that means is that CSA would typically offer options for the consumer to customize compute, storage and network setttings. Then it would build the server with those requirements in mind, automating any billing, changemanagement, Server Patching, Server Licensing, Domain registration, monitoring requirements, etc.
+Although it can't be garenteed that all Subscriptions in a particular CSA implimentation will have the same Component Model behind them, this is quite often the case, Many customer begin their CSA cloud Journey with a simple _Server-As-A-Service_. What that means is that CSA would typically offer options for the consumer to customize compute, storage and network setttings, then it would provision the server with those specifications in mind, automating any billing, changemanagement, approval, Server Patching, Server Licensing, Domain registration, monitoring requirements, etc along the way.
 
-With so many endpoints to manage, when something goes wrong, its useful to have some common Identifiers exposed in CSA which span across all systems, for a "Server-As-A-Service" this might commonly be the Server FQDN or its unique IP Address.
+When something doesn't quite go to plan, and with so many endpoints to manage, its useful to have some common Identifiers exposed in CSA Operations panel which span across all systems, and for a "Server-As-A-Service" this might commonly be the Server FQDN or its unique IP Address.
 
-Exposing these properties to the Operations Manager can become of great benefit, especially when he can link from a hostname back to the CSA Subscription from which it is derived; And here is a way to achieve that:
+Exposing these properties to the Operations Panel can become of great benefit, especially when one can quickly filter a hostname back to the CSA Subscription from which it is derived; And here is a way to achieve that using CSAEO:
 
 1. Add the following to clauses to join your a property value to the resultset in the query defined in _pages/getSubs.jsp_
     ```SQL
