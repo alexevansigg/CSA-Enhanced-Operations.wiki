@@ -51,7 +51,7 @@ The above Select clauses are actually taking a property called _serverName_ from
     LEFT JOIN csa_lifecycle_ex_record le on inst.UUID = le.service_instance_id
       AND le.reverse='0' AND le.callback_pending='1' 
       AND le.callback_bean IN  ('orderOfferingInitializationCallBack',
-'orderOfferingReservationCallBack','orderOfferingDeploymentCallBack')
+     'orderOfferingReservationCallBack','orderOfferingDeploymentCallBack')
     INNER JOIN csa_category cat ON art.state_id = cat.uuid
     INNER JOIN csa_category cat2 ON inst.service_instance_state_id = cat2.uuid
     LEFT JOIN csa_category cat3 on le.execution_status_id = cat3.uuid
