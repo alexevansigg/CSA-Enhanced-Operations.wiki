@@ -9,8 +9,8 @@ In CSA the source of truth of those properties might be inside the CSA component
     INNER JOIN CSA_SERVICE_COMPONENT root_comp on root_comp.UUID=inst.COMPONENT_ROOT_ID
     INNER JOIN CSA_ARTIFACT root_comp_art on root_comp_art.UUID=root_comp.UUID
     LEFT JOIN CSA_SERVICE_COMPONENT first_child on first_child.COMPONENT_PARENT_ID=root_comp.UUID
+    AND first_child.pattern <> 1
     INNER JOIN CSA_ARTIFACT first_child_art on first_child_art.UUID=first_child.UUID 
-    AND first_child_art.DISPLAY_NAME<>'Server' 
     AND first_child_art.DISPLAY_NAME is not null
     LEFT JOIN CSA_PROPERTY p1serverName on p1serverName.ARTIFACT_ID=first_child.UUID 
     AND p1serverName.name='serverName'
